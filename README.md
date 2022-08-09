@@ -1,6 +1,6 @@
 # Téléchargement du manga "One Piece" en scan
 
-Ce script télécharge à partir du site [https://onepiecescan.fr/](https://onepiecescan.fr/). l'intégral du manga "One Piece".
+Ce script télécharge à partir du site [https://onepiecescan.fr/](https://onepiecescan.fr/) l'intégral du manga "One Piece".
 
 Le numéro du dernier chapitre est paramétrable dans le script via une variable `MAX`
 
