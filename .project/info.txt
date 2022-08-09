@@ -1,0 +1,2 @@
+name=one_piece_dl_scan
+description=Script bash téléchargeant les pages du manga "One Piece" chapitre par chapitre
