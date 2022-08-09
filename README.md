@@ -1,7 +1,9 @@
-# Téléchargement du manga "One Piece" en scan
+[English](README.md) | [Français](README.fr.md)
 
-Ce script télécharge à partir du site [https://onepiecescan.fr/](https://onepiecescan.fr/) l'intégral du manga "One Piece".
+# Download the "One Piece" Manga Scans
 
-Le numéro du dernier chapitre est paramétrable dans le script via une variable `MAX`
+This script downloads the complete "One Piece" manga from [https://onepiecescan.fr/](https://onepiecescan.fr/).
 
-Si le script est arrêté, il reprendra là où il s'est arrêté dans le dernier chapitre où il manque des pages.
+The last chapter number can be configured in the script through a `MAX` variable.
+
+If the script stops, it resumes from where it stopped in the last chapter with missing pages.
