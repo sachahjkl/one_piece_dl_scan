@@ -1,0 +1,8 @@
+name: "one_piece_dl_scan"
+description: "Script bash téléchargeant les pages du manga \"One Piece\" chapitre par chapitre"
+topics: []
+homepage: ""
+source:
+  provider: gitlab
+  namespace: "sachahjkl"
+  path: "sachahjkl/one_piece_dl_scan"
