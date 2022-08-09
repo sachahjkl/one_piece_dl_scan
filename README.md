@@ -1,5 +1,3 @@
-[English](README.md) | [Français](README.fr.md)
-
 # Download the "One Piece" Manga Scans
 
 This script downloads the complete "One Piece" manga from [https://onepiecescan.fr/](https://onepiecescan.fr/).
